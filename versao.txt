@@ -1,0 +1,5 @@
+versao=1.0.0
+arquivo=KeyboardGrid-1.0.0.exe
+tamanho=529408
+sha256=6b9622edd6eda8cb50e036b30bf6d315598f544ad054241367aed20c41f25451
+novidades=primeira versão pública
