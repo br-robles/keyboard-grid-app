@@ -1,5 +1,6 @@
-versao=1.0.0
-arquivo=KeyboardGrid-1.0.0.exe
-tamanho=529408
-sha256=6b9622edd6eda8cb50e036b30bf6d315598f544ad054241367aed20c41f25451
-novidades=primeira versão pública
+versao=1.1.0
+arquivo=KeyboardGrid-1.1.0.exe
+tamanho=557056
+sha256=144204f932f2fdb16099a684b386955fe59654911de1b6deb89a86ffe3f9d666
+novidades=o KeyboardGrid agora avisa quando sai versão nova e atualiza com um clique
+assinatura=fb2a785404500e6a1c806ade693676df4e85273854ce0067117c9b8775fa46552033d1a7a69825ee490a59a105ede0bdf6da953bafbeb84ee3f5a4f2959d5596

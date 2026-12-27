@@ -35,7 +35,7 @@ Você troca as teclas, as cores, o tema e a animação, e vê o resultado na hor
 2. Abra o `KeyboardGrid.exe`. O Windows pode avisar que não reconhece o programa, porque ele não tem assinatura digital: clique em **Mais informações** e em **Executar assim mesmo**.
 3. Aperte <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>K</kbd> e o grid aparece.
 
-Para receber uma versão nova, baixe de novo por aqui e troque o arquivo.
+Quando sair versão nova, o KeyboardGrid avisa e atualiza com um clique. Quem baixou a 1.0.0 precisa baixar mais esta vez por aqui.
 
 ## Atalhos
 
@@ -62,7 +62,7 @@ Fora os números, as letras do grid e as setas, tudo pode ser trocado, e cada a�
 
 <details><summary><b>Deixa o computador lento?</b></summary><br>Não. Com o grid fechado, ele usou cerca de 1 MB de memória nos testes e nada do processador. O programa inteiro tem uns 500 KB.</details>
 
-<details><summary><b>Ele grava o que eu digito?</b></summary><br>Não. O programa só escuta o teclado enquanto o grid está aberto, não grava as teclas e não acessa a internet. Seus ajustes ficam só no seu computador, em <code>%APPDATA%\KeyboardGrid</code>.</details>
+<details><summary><b>Ele grava o que eu digito?</b></summary><br>Não. O programa só escuta o teclado enquanto o grid está aberto e não grava as teclas. Seus ajustes ficam só no seu computador, em <code>%APPDATA%\KeyboardGrid</code>. A internet é usada apenas para buscar versão nova aqui no GitHub, e dá para desligar isso no menu do ícone ao lado do relógio.</details>
 
 <details><summary><b>O antivírus reclamou. E agora?</b></summary><br>Alguns antivírus estranham programas que escutam o teclado e não têm assinatura digital. Confira se você baixou por esta página. Para ter certeza de que o arquivo é o mesmo, rode <code>Get-FileHash KeyboardGrid.exe</code> no PowerShell e compare com o <code>sha256</code> do arquivo <a href="versao.txt">versao.txt</a>.</details>
 
